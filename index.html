@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <h1>🛒 SimpleCart</h1>
+  <button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+</header>
+
+<section class="hero">
+  <h2>Shop Smart. Shop Simple.</h2>
+  <p>Premium products with modern shopping experience</p>
+</section>
+
+<main class="container">
+  <div id="productList" class="products"></div>
+</main>
+
+<!-- CART MODAL -->
+<div class="modal" id="cartModal">
+  <div class="modal-box">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+    <h3>Total: ₹<span id="totalPrice">0</span></h3>
+    <button class="primary" onclick="checkout()">Checkout</button>
+    <button class="secondary" onclick="closeCart()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
